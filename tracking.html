@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Shipment Tracking | Nusantara Logistics
+    </title>
+
+    <meta name="description"
+        content="Track your shipment in real time with Nusantara Logistics.">
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="css/style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header id="header">
+
+        <div class="container">
+
+            <div class="navbar">
+
+                <div class="logo">
+
+                    <i class="fa-solid fa-ship"></i>
+
+                    <span>NUSANTARA</span>
+
+                </div>
+
+                <nav>
+
+                    <ul>
+
+                        <li><a href="index.html">Home</a></li>
+
+                        <li><a href="about.html">About</a></li>
+
+                        <li><a href="services.html">Services</a></li>
+
+                        <li><a href="fleet.html">Fleet</a></li>
+
+                        <li><a href="tracking.html">Tracking</a></li>
+
+                        <li><a href="contact.html">Contact</a></li>
+
+                    </ul>
+
+                </nav>
+
+                <a href="contact.html"
+                    class="quote-btn">
+
+                    Request Quote
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- PAGE HERO -->
+
+    <section class="page-hero">
+
+        <div class="container">
+
+            <div class="page-hero-content">
+
+                <h1>
+
+                    Shipment Tracking
+
+                </h1>
+
+                <p>
+
+                    Monitor your shipment status
+                    and logistics progress in real time.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- TRACKING SEARCH -->
+
+    <section class="tracking-section">
+
+        <div class="container">
+
+            <div class="tracking-wrapper">
+
+                <span class="section-subtitle">
+
+                    TRACK YOUR CARGO
+
+                </span>
+
+                <h2>
+
+                    Enter Tracking Number
+
+                </h2>
+
+                <p>
+
+                    Example tracking numbers:
+                    NL240001 or NL240002
+
+                </p>
+
+                <div class="tracking-form">
+
+                    <input
+                        type="text"
+                        id="trackingNumber"
+                        placeholder="Enter Tracking Number">
+
+                    <button
+                        onclick="trackShipment()">
+
+                        Track Shipment
+
+                    </button>
+
+                </div>
+
+                <div id="trackingResult">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- TRACKING FEATURES -->
+
+    <section class="services-section">
+
+        <div class="container">
+
+            <div class="section-header">
+
+                <span class="section-subtitle">
+
+                    TRACKING BENEFITS
+
+                </span>
+
+                <h2>
+
+                    Stay Informed Every Step
+
+                </h2>
+
+            </div>
+
+            <div class="services-grid">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                    </div>
+
+                    <h3>
+
+                        Live Location
+
+                    </h3>
+
+                    <p>
+
+                        Monitor shipment location
+                        throughout the journey.
+
+                    </p>
+
+                </div>
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+
+                        <i class="fa-solid fa-clock"></i>
+
+                    </div>
+
+                    <h3>
+
+                        ETA Updates
+
+                    </h3>
+
+                    <p>
+
+                        Estimated arrival times
+                        updated automatically.
+
+                    </p>
+
+                </div>
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+
+                        <i class="fa-solid fa-box"></i>
+
+                    </div>
+
+                    <h3>
+
+                        Cargo Visibility
+
+                    </h3>
+
+                    <p>
+
+                        Full transparency of
+                        shipment movement.
+
+                    </p>
+
+                </div>
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+
+                        <i class="fa-solid fa-bell"></i>
+
+                    </div>
+
+                    <h3>
+
+                        Status Alerts
+
+                    </h3>
+
+                    <p>
+
+                        Receive important updates
+                        on shipment progress.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+        <!-- SHIPMENT TIMELINE -->
+
+    <section class="about-section">
+
+        <div class="container">
+
+            <div class="section-header">
+
+                <span class="section-subtitle">
+
+                    SHIPMENT PROCESS
+
+                </span>
+
+                <h2>
+
+                    Delivery Timeline
+
+                </h2>
+
+            </div>
+
+            <div class="services-grid">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+
+                        <i class="fa-solid fa-box-open"></i>
+
+                    </div>
+
+                    <h3>
+
+                        Cargo Received
+
+                    </h3>
+
+                    <p>
+
+                        Shipment successfully
+                        received and verified.
+
+                    </p>
+
+                </div>
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+
+                        <i class="fa-solid fa-warehouse"></i>
+
+                    </div>
+
+                    <h3>
+
+                        Warehouse Processing
+
+                    </h3>
+
+                    <p>
+
+                        Cargo inspected and prepared
+                        for transportation.
+
+                    </p>
+
+                </div>
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+
+                        <i class="fa-solid fa-truck-fast"></i>
+
+                    </div>
+
+                    <h3>
+
+                        In Transit
+
+                    </h3>
+
+                    <p>
+
+                        Shipment currently moving
+                        toward destination.
+
+                    </p>
+
+                </div>
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+
+                        <i class="fa-solid fa-circle-check"></i>
+
+                    </div>
+
+                    <h3>
+
+                        Delivered
+
+                    </h3>
+
+                    <p>
+
+                        Cargo delivered safely
+                        to the final destination.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- TRACKING DASHBOARD -->
+
+    <section class="fleet-section">
+
+        <div class="container">
+
+            <div class="section-header">
+
+                <span class="section-subtitle">
+
+                    LIVE STATUS
+
+                </span>
+
+                <h2>
+
+                    Sample Tracking Dashboard
+
+                </h2>
+
+            </div>
+
+            <div class="tracking-wrapper">
+
+                <div style="text-align:left;">
+
+                    <h3>
+
+                        Tracking Number:
+                        NL240001
+
+                    </h3>
+
+                    <br>
+
+                    <p>
+
+                        Status:
+                        <strong style="color:#1da1f2;">
+                            In Transit
+                        </strong>
+
+                    </p>
+
+                    <br>
+
+                    <p>
+
+                        Current Location:
+                        Batam Port
+
+                    </p>
+
+                    <br>
+
+                    <p>
+
+                        Destination:
+                        Jakarta Distribution Center
+
+                    </p>
+
+                    <br>
+
+                    <p>
+
+                        Estimated Arrival:
+                        June 15, 2026
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- TRACKING STATS -->
+
+    <section class="stats-section">
+
+        <div class="container">
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+
+                    <h2>
+
+                        98%
+
+                    </h2>
+
+                    <p>
+
+                        On-Time Delivery Rate
+
+                    </p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <h2>
+
+                        24/7
+
+                    </h2>
+
+                    <p>
+
+                        Tracking Availability
+
+                    </p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <h2>
+
+                        500+
+
+                    </h2>
+
+                    <p>
+
+                        Shipments Tracked
+
+                    </p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <h2>
+
+                        100%
+
+                    </h2>
+
+                    <p>
+
+                        Visibility Coverage
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FAQ -->
+
+    <section class="services-section">
+
+        <div class="container">
+
+            <div class="section-header">
+
+                <span class="section-subtitle">
+
+                    FAQ
+
+                </span>
+
+                <h2>
+
+                    Tracking Questions
+
+                </h2>
+
+            </div>
+
+            <div class="services-grid">
+
+                <div class="service-card">
+
+                    <h3>
+
+                        Where can I find my tracking number?
+
+                    </h3>
+
+                    <p>
+
+                        Tracking numbers are provided
+                        after shipment registration.
+
+                    </p>
+
+                </div>
+
+                <div class="service-card">
+
+                    <h3>
+
+                        How often is tracking updated?
+
+                    </h3>
+
+                    <p>
+
+                        Shipment status updates are
+                        synchronized regularly.
+
+                    </p>
+
+                </div>
+
+                <div class="service-card">
+
+                    <h3>
+
+                        What if my shipment is delayed?
+
+                    </h3>
+
+                    <p>
+
+                        Our support team will provide
+                        updates and assistance.
+
+                    </p>
+
+                </div>
+
+                <div class="service-card">
+
+                    <h3>
+
+                        Can I track multiple shipments?
+
+                    </h3>
+
+                    <p>
+
+                        Yes, each shipment can be
+                        tracked using its unique code.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+        <!-- SUPPORT SECTION -->
+
+    <section class="why-us">
+
+        <div class="container">
+
+            <div class="section-header">
+
+                <span class="section-subtitle">
+
+                    CUSTOMER SUPPORT
+
+                </span>
+
+                <h2>
+
+                    Need Assistance With Your Shipment?
+
+                </h2>
+
+            </div>
+
+            <div class="why-grid">
+
+                <div class="why-card">
+
+                    <i class="fa-solid fa-headset"></i>
+
+                    <h3>
+
+                        24/7 Support
+
+                    </h3>
+
+                    <p>
+
+                        Our support team is available
+                        around the clock to assist you.
+
+                    </p>
+
+                </div>
+
+                <div class="why-card">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <h3>
+
+                        Phone Assistance
+
+                    </h3>
+
+                    <p>
+
+                        Speak directly with our
+                        logistics specialists.
+
+                    </p>
+
+                </div>
+
+                <div class="why-card">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <h3>
+
+                        Email Support
+
+                    </h3>
+
+                    <p>
+
+                        Send inquiries and receive
+                        shipment updates via email.
+
+                    </p>
+
+                </div>
+
+                <div class="why-card">
+
+                    <i class="fa-solid fa-comments"></i>
+
+                    <h3>
+
+                        Live Communication
+
+                    </h3>
+
+                    <p>
+
+                        Fast responses to ensure
+                        smooth shipment monitoring.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CTA -->
+
+    <section class="tracking-section">
+
+        <div class="container">
+
+            <div class="tracking-wrapper">
+
+                <span class="section-subtitle">
+
+                    STAY CONNECTED
+
+                </span>
+
+                <h2>
+
+                    Need Logistics Solutions?
+
+                </h2>
+
+                <p>
+
+                    Contact our logistics team today
+                    for transportation, warehousing,
+                    cargo handling and shipment support.
+
+                </p>
+
+                <a href="contact.html"
+                    class="btn-primary">
+
+                    Contact Support
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div>
+
+                    <h3>
+
+                        NUSANTARA LOGISTICS
+
+                    </h3>
+
+                    <p>
+
+                        Reliable shipment tracking,
+                        logistics management and
+                        transportation solutions
+                        across Indonesia.
+
+                    </p>
+
+                </div>
+
+                <div>
+
+                    <h4>
+
+                        Company
+
+                    </h4>
+
+                    <ul>
+
+                        <li>
+                            <a href="about.html">
+                                About Us
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="services.html">
+                                Services
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="fleet.html">
+                                Fleet
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <div>
+
+                    <h4>
+
+                        Tracking
+
+                    </h4>
+
+                    <ul>
+
+                        <li>
+                            Shipment Status
+                        </li>
+
+                        <li>
+                            Cargo Visibility
+                        </li>
+
+                        <li>
+                            ETA Updates
+                        </li>
+
+                        <li>
+                            Support Center
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <div>
+
+                    <h4>
+
+                        Contact
+
+                    </h4>
+
+                    <ul>
+
+                        <li>
+                            Batam, Indonesia
+                        </li>
+
+                        <li>
+                            +62 851-1900-8976
+                        </li>
+
+                        <li>
+                            info@nusantaralogistics.com
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                © 2026 Nusantara Logistics.
+                All Rights Reserved.
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- FLOATING WHATSAPP -->
+
+    <a
+        href="https://wa.me/6285119008976"
+        target="_blank"
+        class="whatsapp-float">
+
+        <i class="fab fa-whatsapp"></i>
+
+    </a>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
